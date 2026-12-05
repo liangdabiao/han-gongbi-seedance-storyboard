@@ -1,0 +1,22 @@
+{
+ "C01": {
+  "thread_id": "skill_001955b0-6c02-4fa8-a79d-4ba24d1ebf0e",
+  "run_id": "skill_b5777448-bd53-465d-a93f-d579da76f331"
+ },
+ "C03": {
+  "thread_id": "skill_c333df8f-b084-49d1-b4a9-a106e41d8fee",
+  "run_id": "skill_02c59a2d-7048-4b80-9c72-31820f7628da"
+ },
+ "S01": {
+  "thread_id": "skill_92560c68-796f-457e-8a23-0b56216fb547",
+  "run_id": "skill_4225d545-c195-4ebd-808b-ed63810e2d80"
+ },
+ "S02": {
+  "thread_id": "skill_84de63fb-3d45-4718-87c2-0a69ecd08684",
+  "run_id": "skill_3efc69e7-441b-48e4-abae-ea0173f24d56"
+ },
+ "S03": {
+  "thread_id": "skill_85366fc3-ea79-4cac-ada9-558967a49023",
+  "run_id": "skill_2fc0b26b-394f-4161-aaac-601f43c4ccc5"
+ }
+}
